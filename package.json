@@ -58,7 +58,7 @@
     "@types/node": "^25.3.5",
     "@types/react": "^19.1.0",
     "@types/react-dom": "^19.1.0",
-    "@vitejs/plugin-react": "^5.1.0",
+    "@vitejs/plugin-react": "^5.2.0",
     "chromium-bidi": "^15.0.0",
     "eslint": "^9.21.0",
     "eslint-config-prettier": "^10.1.8",
